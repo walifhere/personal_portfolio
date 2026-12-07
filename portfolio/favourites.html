@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My favourites | Walif&rsquo;s Voyage</title>
+<meta name="description" content="Walif's favourite music, movies, TV shows, series and books.">
+<meta name="theme-color" content="#120b0c">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav">
+    <a class="brand" href="index.html" aria-label="Walif's Voyage, home"><img src="assets/img/logo.svg" width="40" height="40" alt=""><span class="brand-name">Walif&rsquo;s Voyage</span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-sub"><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-hobbies">Hobbies<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="submenu" id="sub-hobbies"><li><a href="fitness.html">Fitness</a></li><li><a href="music.html">Drums</a></li><li><a href="tabletennis.html">Table tennis</a></li><li><a href="photography.html">Photography</a></li></ul></li>
+        <li><a href="us.html">Us</a></li>
+        <li><a href="memes.html">Memes</a></li>
+        <li class="has-sub"><button class="sub-toggle is-active" type="button" aria-expanded="false" aria-controls="sub-myfavourites">My favourites<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="submenu" id="sub-myfavourites"><li><a href="favourites.html#music">Music</a></li><li><a href="favourites.html#movies">Movies</a></li><li><a href="favourites.html#tv">TV shows</a></li><li><a href="favourites.html#series">Series</a></li><li><a href="favourites.html#books">Books</a></li></ul></li>
+        <li><a href="id.html">ID card</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-brass btn-sm" type="button" data-bless>Get Blessed</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<div class="page">
+<div class="phead"><a class="back-btn" href="index.html" aria-label="Back to the homepage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg><span>Home</span></a><h1>My favourites</h1><p class="sub">Pick a channel. Each one is a shelf of things I love.</p></div>
+<div class="chan" role="tablist" aria-label="Favourites channels"><button type="button" role="tab" data-chan="music" aria-selected="false" aria-label="Music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span>Music</span></button><button type="button" role="tab" data-chan="movies" aria-selected="false" aria-label="Movies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><span>Movies</span></button><button type="button" role="tab" data-chan="tv" aria-selected="false" aria-label="TV shows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M8 3l4 3 4-3M8 21h8"/></svg><span>TV shows</span></button><button type="button" role="tab" data-chan="series" aria-selected="false" aria-label="Series"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="12" height="9" rx="2"/><rect x="9" y="12" width="12" height="9" rx="2"/></svg><span>Series</span></button><button type="button" role="tab" data-chan="books" aria-selected="false" aria-label="Books"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2V5z"/><path d="M4 19a2 2 0 012-2h13"/></svg><span>Books</span></button></div>
+<div class="panels"><section class="panel" id="p-music" role="tabpanel" aria-label="Music">
+  <div class="deck">
+    <div class="turntable"><div class="vinyl"><div class="vlabel"><span id="vlabelTxt"></span></div></div><div class="arm"></div></div>
+    <div class="tracks">
+      <p class="np">Now playing</p>
+      <h3 id="npTitle"></h3>
+      <div class="eq" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span style="--i:11"></span><span style="--i:12"></span><span style="--i:13"></span></div>
+      <ol class="tl" aria-label="My six favourite songs"><li><button type="button" data-title="Anmone 2"><span class="n">01</span><span>Anmone 2</span><span class="dot"></span></button></li><li><button type="button" data-title="Smells Like Teen Spirit"><span class="n">02</span><span>Smells Like Teen Spirit</span><span class="dot"></span></button></li><li><button type="button" data-title="Beat It"><span class="n">03</span><span>Beat It</span><span class="dot"></span></button></li><li><button type="button" data-title="Popular"><span class="n">04</span><span>Popular</span><span class="dot"></span></button></li><li><button type="button" data-title="Pori"><span class="n">05</span><span>Pori</span><span class="dot"></span></button></li><li><button type="button" data-title="Alfaaz"><span class="n">06</span><span>Alfaaz</span><span class="dot"></span></button></li></ol>
+      <div class="trow"><button class="btn btn-ghost btn-sm" id="playPause" type="button" aria-pressed="true">Pause the record</button><a class="yt" id="ytLink" href="#" target="_blank" rel="noopener">Search on YouTube (new tab)</a></div>
+    </div>
+  </div>
+</section><section class="panel" id="p-movies" role="tabpanel" aria-label="Movies"><div class="panel-h"><h2>Movies</h2><p>Four films I can rewatch without getting bored.</p></div><ul class="tickets"><li class="ticket"><div class="big">9.0<small> /10</small></div><h3>Avengers: Endgame</h3><p>A ten-year story that finally pays off. The portals scene still gives me chills.</p><div class="perf"><span class="score-bar" role="img" aria-label="My rating: 9.0 out of 10"><span class="bar"><i style="--w:90%"></i></span><b>9.0</b></span></div></li><li class="ticket"><div class="big">9.5<small> /10</small></div><h3>Interstellar</h3><p>The film that made me look at the sky differently. Space, time and a father&#x27;s promise in one story.</p><div class="perf"><span class="score-bar" role="img" aria-label="My rating: 9.5 out of 10"><span class="bar"><i style="--w:95%"></i></span><b>9.5</b></span></div></li><li class="ticket"><div class="big">9.0<small> /10</small></div><h3>Fight Club</h3><p>Gets sharper every time I rewatch it.</p><div class="perf"><span class="score-bar" role="img" aria-label="My rating: 9.0 out of 10"><span class="bar"><i style="--w:90%"></i></span><b>9.0</b></span></div></li><li class="ticket"><div class="big">8.5<small> /10</small></div><h3>Harry Potter</h3><p>The films I grew up with. I can start from any one of them.</p><div class="perf"><span class="score-bar" role="img" aria-label="My rating: 8.5 out of 10"><span class="bar"><i style="--w:85%"></i></span><b>8.5</b></span></div></li></ul></section><section class="panel" id="p-tv" role="tabpanel" aria-label="TV shows"><div class="panel-h"><h2>TV shows</h2><p>Sitcoms and crime, for when I need a break.</p></div><ul class="guide"><li><span class="ch">1</span><div><h3>The Big Bang Theory</h3><p>Physics jokes that finally make sense to me, and proof that science can be fun.</p></div><span class="score-bar" role="img" aria-label="My rating: 8.5 out of 10"><span class="bar"><i style="--w:85%"></i></span><b>8.5</b></span></li><li><span class="ch">2</span><div><h3>Friends</h3><p>My comfort show. I can start at any episode and feel at home.</p></div><span class="score-bar" role="img" aria-label="My rating: 9.0 out of 10"><span class="bar"><i style="--w:90%"></i></span><b>9.0</b></span></li><li><span class="ch">3</span><div><h3>The Mentalist</h3><p>I like trying to solve each case before the reveal.</p></div><span class="score-bar" role="img" aria-label="My rating: 8.5 out of 10"><span class="bar"><i style="--w:85%"></i></span><b>8.5</b></span></li></ul></section><section class="panel" id="p-series" role="tabpanel" aria-label="Series"><div class="panel-h"><h2>Series</h2><p>Big stories that I finished too quickly.</p></div><ul class="rings"><li class="ring-card"><div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="42"/><circle class="val" cx="50" cy="50" r="42" style="--v:9.0"/></svg><b>9.0</b></div><div><h3>Game of Thrones</h3><p>A huge world with hard choices and no safe characters.</p></div></li><li class="ring-card"><div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="42"/><circle class="val" cx="50" cy="50" r="42" style="--v:8.5"/></svg><b>8.5</b></div><div><h3>Loki</h3><p>Time, choices and a villain more interesting than most heroes.</p></div></li></ul></section><section class="panel" id="p-books" role="tabpanel" aria-label="Books"><div class="panel-h"><h2>Books</h2><p>Three books I would hand to anyone.</p></div>
+  <div class="library">
+    <div class="shelf" role="group" aria-label="Bookshelf. Choose a book to read my note.">
+      <button class="book b-hp" type="button" style="--h:78%" aria-pressed="false" aria-label="The Harry Potter series" data-title="The Harry Potter series" data-meta="Fantasy, 1997 to 2007" data-by="J.K. Rowling" data-rate="9.5" data-why="The books that got me reading for fun."><i style="--c:#5a1a24;--hh:86%"></i><i style="--c:#1f3a5f;--hh:90%"></i><i style="--c:#2f4a2f;--hh:94%"></i><i style="--c:#6b4a1a;--hh:86%"></i><i style="--c:#3a2a5a;--hh:90%"></i><i style="--c:#4a1f3a;--hh:94%"></i><i style="--c:#2a2a2a;--hh:86%"></i></button>
+      <button class="book" type="button" style="--h:92%;width:clamp(3rem,6vw,5rem);background:linear-gradient(90deg,#16233a,#24406b)" aria-pressed="false" data-title="A Brief History of Time" data-meta="Science, 1988" data-by="Stephen Hawking" data-rate="9.0" data-why="Stephen Hawking on black holes and the beginning of the universe. The book closest to my goal."><span>A Brief History of Time</span></button>
+      <button class="book" type="button" style="--h:70%;width:clamp(2.6rem,5vw,4.2rem);background:linear-gradient(90deg,#e9dfcf,#cdbfa8);color:#2a1417" aria-pressed="false" data-title="To Kill a Mockingbird" data-meta="Classic, 1960" data-by="Harper Lee" data-rate="8.5" data-why="A quiet book about courage and fairness that I keep thinking about."><span>To Kill a Mockingbird</span></button>
+      <div class="bookend" aria-hidden="true"></div>
+    </div>
+    <div class="detail" aria-live="polite"><p class="meta" id="bookMeta"></p><h3 id="bookTitle"></h3><p class="by" id="bookBy"></p><p id="bookWhy"></p><span class="score-bar" id="bookRate" role="img" aria-label="My rating"><span class="bar"><i style="--w:0%"></i></span><b></b></span></div>
+  </div></section></div>
+</div>
+</main>
+
+<dialog class="bless" id="blessDialog" aria-labelledby="blessTitle">
+  <div class="bless-head"><h2 id="blessTitle">Delivering your blessing</h2><button class="icon-btn" id="blessClose" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <video id="blessVideo" playsinline controls preload="none" src="assets/video/blessed.mp4"></video>
+  <p class="bless-foot" id="blessFoot" aria-live="polite">Stay for the whole thing. It counts.</p>
+</dialog>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
